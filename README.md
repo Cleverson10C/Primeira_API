@@ -1,12 +1,16 @@
+# 🔌 API de Autores e Postagens
 
-# Primeira_API
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-22272E?style=for-the-badge&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-527866?style=for-the-badge)
 
-API de Autores e Postagens
+## 📋 Sobre o projeto
 
-## Descrição
-Esta API permite gerenciar autores e postagens, incluindo autenticação JWT, cadastro, edição e exclusão de autores, além de listagem de postagens.
+API REST em Flask para gerenciar autores e consultar postagens. O login fornece um token JWT para acessar as rotas protegidas. Os dados são armazenados em SQLite.
 
-## Instalação
+## ⚙️ Instalação
+
 1. Clone o repositório ou baixe os arquivos.
 2. Crie um ambiente virtual:
 	```pwsh
@@ -14,14 +18,17 @@ Esta API permite gerenciar autores e postagens, incluindo autenticação JWT, ca
 	.\venv\Scripts\Activate
 	```
     
-## Uso
+
+## 🚀 Como executar
+
 1. Execute a aplicação:
 	```pwsh
 	python app.py
 	```
 2. Acesse as rotas usando ferramentas como Postman ou curl.
 
-## Rotas Principais
+## 🔌 Rotas Principais
+
 - `GET /health` — Verifica o status da API e do banco de dados
 - `POST /login` — Realiza login e retorna um token JWT
 - `GET /postagens` — Lista todas as postagens (requer token)
@@ -31,7 +38,8 @@ Esta API permite gerenciar autores e postagens, incluindo autenticação JWT, ca
 - `PUT /autores/<id_autor>` — Altera dados de um autor (requer token)
 - `DELETE /autores/<id_autor>` — Exclui autor (requer token)
 
-## Autenticação
+## 🔐 Autenticação
+
 Utilize o endpoint `/login` para obter um token JWT. Inclua o token no header das requisições protegidas:
 ```
 x-access-token: <seu_token>
@@ -41,16 +49,26 @@ ou
 Authorization: Bearer <seu_token>
 ```
 
-## Usuário Padrão
-- Nome: Cleverson Passos
-- Email: cleversonpassos35@gmail.com
-- Senha: 123456
+## Usuário padrão
+
+O projeto inclui uma conta de demonstração. Consulte a inicialização da aplicação para configurar suas credenciais em um ambiente local.
 
 ## Banco de Dados
+
 O banco utilizado é SQLite (`banco_de_dados.db`).
 
-## Deploy
+## 🌐 Deploy
+
 O projeto está pronto para deploy em plataformas como Render. Veja o arquivo `Procfile` para detalhes.
 
-## Licença
+## 📄 Licença
+
 Este projeto é apenas para fins de estudo.
+
+## 👨‍💻 Desenvolvedor
+
+**Cleverson dos Passos**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Cleverson10C-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cleverson10C)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-www.cleversondev.com.br-0F766E?style=for-the-badge)](https://www.cleversondev.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cleverson%20dos%20Passos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cleverson-dos-passos/)
