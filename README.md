@@ -18,6 +18,19 @@ A **API de Autores e Postagens** é um projeto de estudo que reúne autenticaç�
 
 O SQLite mantém os registros. O endpoint `/health` verifica a disponibilidade da API e o acesso ao banco.
 
+## 🗂️ Estrutura do projeto
+
+```text
+Primeira_API/
+├── app.py                       # API Flask com autenticação JWT e rotas de autores e postagens
+├── estrutura_banco_de_dados.py  # Modelos de autores e postagens e inicialização do banco
+├── banco_de_dados.db            # Banco de dados SQLite
+├── requirements.txt             # Dependências da API
+├── Procfile                     # Comando de inicialização com Gunicorn
+├── .gitignore                   # Arquivos ignorados pelo Git
+└── README.md                    # Documentação do projeto
+```
+
 ## ⚙️ Instalação
 
 1. Clone o repositório ou baixe os arquivos.
