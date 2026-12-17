@@ -7,7 +7,16 @@
 
 ## 📋 Sobre o projeto
 
-API REST em Flask para gerenciar autores e consultar postagens. O login fornece um token JWT para acessar as rotas protegidas. Os dados são armazenados em SQLite.
+A **API de Autores e Postagens** é um projeto de estudo que reúne autenticação, persistência e operações REST em Flask.
+
+### Como funciona na prática
+
+1. Faça o login para obter um token JWT e use-o nas requisições protegidas.
+2. Consulte as postagens ou gerencie autores. A API oferece listagem, consulta por ID, criação, atualização e exclusão de autores.
+
+### Como o projeto é construído
+
+O SQLite mantém os registros. O endpoint `/health` verifica a disponibilidade da API e o acesso ao banco.
 
 ## ⚙️ Instalação
 
